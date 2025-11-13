@@ -1,5 +1,3 @@
-## Reports Help
-
 This documentation will help you understand the different reports available within the application.
 
  * **Bid Request Matrix Report** - Shows a list of all the requested items in a bid, then breaks out how many of each requestor requested that item.
