@@ -2,7 +2,7 @@
 
 Welcome to the Obiddable Help wiki! This is the location of help and information for using the Obiddable application. 
 
-*Please read our [What is this](What-Is-This) if you're not sure what this project is about.*
+*Please read our [What Is This](What-Is-This) if you're not sure what this project is about.*
 
 ### Documentation
 * [Installation Guide](I.-Installation-Guide)
