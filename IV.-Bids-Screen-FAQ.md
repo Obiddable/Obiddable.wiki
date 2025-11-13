@@ -1,4 +1,3 @@
-# Bids FAQ
 
 ## Q: How do I create a new Bid?
 
