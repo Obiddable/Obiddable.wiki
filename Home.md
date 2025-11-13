@@ -1,5 +1,7 @@
 
-## Welcome to the OBiddable Help Wiki! <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/f128cde9-9d1d-447a-bdf1-1ee7209c9eae" />
+## Welcome to the OBiddable Help Wiki! 
+<img width="32px" height="32px" alt="image" src="https://github.com/user-attachments/assets/7bf82bbb-6cc4-4a24-acd7-ec175e62db46" />
+
 
 Welcome to the Obiddable Help wiki! This is the location of help and information for using the Obiddable application. 
 
