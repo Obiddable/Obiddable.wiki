@@ -6,8 +6,8 @@ Welcome to the Obiddable Help wiki! This is the location of help and information
 
 ### Documentation
 * [Installation Guide](I.-Installation-Guide)
-* [Application Configuration](II. Application Configuration)
-* [General Navigation](III. General Navigation)
-* [The Full Process](IV. The Full Process)
-* [Bids Screen FAQ](V. Bids Screen FAQ)
-* [Reports](VI. Reports Help)[text](url)
+* [Application Configuration](II.-Application-Configuration)
+* [General Navigation](III.-General-Navigation)
+* [The Full Process](IV.-The-Full-Process)
+* [Bids Screen FAQ](V.-Bids-Screen-FAQ)
+* [Reports](VI.-Reports-Help)
