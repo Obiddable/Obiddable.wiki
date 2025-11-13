@@ -3,15 +3,6 @@ This website includes all the documentation needed to understand the Obiddable a
 ## Categories
 * [App
 
-### General Navigation
-
-The application is designed to be a typical Windows application. If the user is familiar with using Windows within normal circumstances, they should have little to no problems navigating the application without assistance. There are extra features included that the user may not be aware of. This documentation will help the user become more familar with how to navigate the application as well as use the more advanced navigational features.
-
-![What the main list view screen looks like on Entities Maintenance screen.](img/navigation_top.jpg)
-
-The application can be navigated on most screens using the keyboard. This includes the arrow keys, exit key,
-& return key. There are also hotkeys for certain functions, which are typically listed on those specific actions.
-
 ## Bid Overview Process
 
 This documentation will help you understand how the different elements within the process work together to continue out to the final process.
@@ -294,29 +285,6 @@ After the purchase orders are generated, open a purchase order. On this screen y
 ### Step 13: Bid Rollover Process
 
 After a bid is fully completed, you can roll a bid into the next year. Go to Step 1 > Beginning a Bid > Bids Maintenance > Rolling a Bid for more information.
-
-## Reports Help
-
-This documentation will help you understand the different reports available within the application.
-
-<details>
-<summary>Reports</summary>
-
- * **Bid Request Matrix Report** - Shows a list of all the requested items in a bid, then breaks out how many of each requestor requested that item.
- * **Bid Requests Detail Report** - Shows detail of all requestors, requests, requested items in a bid. Shows estimated prices, overriden estimated prices, & election prices.
- * **Bid Requests Summary Report** - Shows summary of all requestors, requests, requested items in a bid. Shows estimated prices, overriden estimated prices, & election prices.
- * **Bid Summary Report** -
- * **Bid Tally Report** - Shows a listing of all requested items and responses for those items, highlights which item is elected. Used during Election Maintenance.
- * **Detailed Distribution Report** - Gives information to the custodians receiving the elected items. Grouped based on Vendor & Building.
- * **Election Confirmation Sheet Report** - This sheet is used to collect information from users outside the application, it shows what's been elected and what all responses are available for each requested item. The user of the sheet is able to check responses that they would like and write in a reason they selected what they did.
- * **Expenditures by Requestor Report**
- * **No Response Items Report** - Shows a listing of all requested items that had no vendor responses.
- * **Price Override Report** - Shows a listing of all requested items that had an overriden price specified by a requestor.
- * **Vendor Detail Report** -
- * **Vendor Specification Report** - Prints out all requested items by all requestors within the bid. Gives the quantity requested total and all information necessary for the vendor to respond.
- * **Vendor Summary Report** -
-
-</details>
 
 ## Screens
 
