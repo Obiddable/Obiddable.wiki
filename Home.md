@@ -1,5 +1,5 @@
 
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/0ef86658-019a-44be-bf8f-9b372abc70dc" />
+<img alt="image" src="https://github.com/user-attachments/assets/0ef86658-019a-44be-bf8f-9b372abc70dc" />
 
 
 ## Welcome to the OBiddable Help Wiki!
