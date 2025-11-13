@@ -1,1 +1,8 @@
-This website includes all the documentation needed to understand the Obiddable application. Please note that some of this information is in the process of being edited or added upon.
+## Welcome to the OBiddable Help Wiki!
+
+Welcome to the Obiddable Help wiki! This is the location of help and information for using the Obiddable application. 
+
+*Please read our [What is this] if you're not sure what this project is about.*
+
+### Documentation
+* [Installation]
