@@ -10,4 +10,4 @@ Welcome to the Obiddable Help wiki! This is the location of help and information
 * [General Navigation](III. General Navigation)
 * [The Full Process](IV. The Full Process)
 * [Bids Screen FAQ](V. Bids Screen FAQ)
-* [Reports](VI. Reports Help)
+* [Reports](VI. Reports Help)[text](url)
