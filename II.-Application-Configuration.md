@@ -14,25 +14,25 @@ Within the Bids Maintenance List Screen in the top right hand corner click the g
 
 
 ###### Click Exports Folder Browse Button
-![Image showing browse button next to the export box.](img/Application/config/exportsBrowseButton.png)
+![Image showing browse button next to the export box.](img/application/config/exportsBrowseButton.png)
 
 Click the browse button next to the export box. You will be prompted with a window.
 
 
 ###### Select Exports Folder
-![Image showing the selection of the folder you would like all exported files to generate to.](img/Application/config/selectFIlePath.png)
+![Image showing the selection of the folder you would like all exported files to generate to.](img/application/config/selectFIlePath.png)
 
 Navigate to the folder you would like all exported files to automatically generate to.
 
 
 ###### Optional: Enable automatic saving.
-![Supress File Path Selection Checkbox](img/Application/config/supressFilePathSelection.png)
+![Supress File Path Selection Checkbox](img/application/config/supressFilePathSelection.png)
 
 Optionally, uncheck checkbox marked "Supress File Path Selections on Saving" in order to automatically generate reports without having to select a file path.
 
 
 ###### Save Changes
-![Save Changes Button](/img/Application/config/saveChangesButton.png)
+![Save Changes Button](/img/application/config/saveChangesButton.png)
 
 Click "Save Changes" button to save all changes.
 
@@ -46,31 +46,31 @@ at the top right select the Config button. A window will show with configuration
 
 
 ###### Open the Configuration Window
-![Config Button](img/Application/config/configButton.png)
+![Config Button](img/application/config/configButton.png)
 
 Within the Bids Maintenance List Screen in the top right hand corner click the gear icon labeled "Config". This will open the configuration window.
 
 
 ###### Click Reports Folder Browse Button
-![Image showing browse button next to the reports box.](img/Application/config/reportsBrowseButton.png)
+![Image showing browse button next to the reports box.](img/application/config/reportsBrowseButton.png)
 
 Click the browse button next to the reports box. You will be prompted with a window.
 
 
 ###### Select Reports Folder
-![Image showing the selection of the folder you would like all generated reports to generate to.](img/Application/config/selectFIlePath.png)
+![Image showing the selection of the folder you would like all generated reports to generate to.](img/application/config/selectFIlePath.png)
 
 Navigate to the folder you would like all generated reports to automatically generate to.
 
 
 ###### Optional: Enable automatic saving.
-![Supress File Path Selection Checkbox](img/Application/config/supressFilePathSelection.png)
+![Supress File Path Selection Checkbox](img/application/config/supressFilePathSelection.png)
 
 Optionally, uncheck checkbox marked "Supress File Path Selections on Saving" in order to automatically generate reports without having to select a file path.
 
 
 ###### Save Changes
-![Save Changes Button](/img/Application/config/saveChangesButton.png)
+![Save Changes Button](/img/application/config/saveChangesButton.png)
 
 Click "Save Changes" button to save all changes.
 
@@ -85,17 +85,17 @@ open the file as normal.
 
 
 ###### Open the Configuration Window
-![Config Button](img/Application/config/configButton.png)
+![Config Button](img/application/config/configButton.png)
 
 Within the Bids Maintenance List Screen in the top right hand corner click the gear icon labeled "Config". This will open the configuration window.
 
 ###### Enable automatic saving.
-![Supress File Path Selection Checkbox](img/Application/config/supressFilePathSelection.png)
+![Supress File Path Selection Checkbox](img/application/config/supressFilePathSelection.png)
 
 Uncheck checkbox marked "Supress File Path Selections on Saving" in order to automatically generate reports without having to select a file path.
 
 ###### Save Changes
-![Save Changes Button](/img/Application/config/saveChangesButton.png)
+![Save Changes Button](/img/application/config/saveChangesButton.png)
 
 Click "Save Changes" button to save all changes.
 
@@ -109,17 +109,17 @@ Config button. A window will show with configuration options:
 
 
 ###### Open the Configuration Window
-![Config Button](img/Application/config/configButton.png)
+![Config Button](img/application/config/configButton.png)
 
 Within the Bids Maintenance List Screen in the top right hand corner click the gear icon labeled "Config". This will open the configuration window.
 
 ###### Uncheck Open All Exports Checkbox
-![Image showing](img/Application/config/autoOpenExports.png)
+![Image showing](img/application/config/autoOpenExports.png)
 
 Uncheck the option marked "Automatically Open All Export Files"
 
 ###### Save Changes
-![Save Changes Button](/img/Application/config/saveChangesButton.png)
+![Save Changes Button](/img/application/config/saveChangesButton.png)
 
 Click "Save Changes" button to save all changes.
 
@@ -133,17 +133,17 @@ select the Config button. A window will show with configuration options:
 
 
 ###### Open the Configuration Window
-![Config Button](img/Application/config/configButton.png)
+![Config Button](img/application/config/configButton.png)
 
 Within the Bids Maintenance List Screen in the top right hand corner click the gear icon labeled "Config". This will open the configuration window.
 
 ###### Uncheck Open All Reports Checkbox
-![Image showing ](img/Application/config/autoOpenReports.png)
+![Image showing ](img/application/config/autoOpenReports.png)
 
 Uncheck the option marked "Automatically Open All Generated Reports"
 
 ###### Save Changes
-![Save Changes Button](/img/Application/config/saveChangesButton.png)
+![Save Changes Button](/img/application/config/saveChangesButton.png)
 
 Click "Save Changes" button to save all changes.
 
@@ -156,7 +156,7 @@ All users are able to delete bids, however the feature is only enabled if the us
 
 
 ###### Open the Configuration Window
-![Config Button](img/Application/config/configButton.png)
+![Config Button](img/application/config/configButton.png)
 
 Within the Bids Maintenance List Screen in the top right hand corner click the gear icon labeled "Config". This will open the configuration window.
 
@@ -166,7 +166,7 @@ Within the Bids Maintenance List Screen in the top right hand corner click the g
 Uncheck the option labeled "Allow Bid Deletions"
 
 ###### Save Changes
-![Save Changes Button](/img/Application/config/saveChangesButton.png)
+![Save Changes Button](/img/application/config/saveChangesButton.png)
 
 Click "Save Changes" button to save all changes.
 
