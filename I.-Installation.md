@@ -37,4 +37,4 @@ This zip file contains all the necessary files for the application to run.
 3. Double-click `Obiddable.exe` to launch the application
 
 **Note**: Windows will prompt you with a dialog box saying that you were protected from unknown software, on this dialog you must click Run Anyways. 
-<img width="547" height="513" alt="image" src="https://github.com/user-attachments/assets/c229ed5c-7c81-467a-b94d-d3d8e65e2e77" />
+ * <img width="547" height="513" alt="image" src="https://github.com/user-attachments/assets/c229ed5c-7c81-467a-b94d-d3d8e65e2e77" />
