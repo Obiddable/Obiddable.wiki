@@ -8,7 +8,7 @@ screen, at the top right select the Config button. A window will show with confi
 
 
 ###### Open the Configuration Window
-![Config Button](img/Application/config/configButton.png)
+![Config Button](img/application/config/configButton.png)
 
 Within the Bids Maintenance List Screen in the top right hand corner click the gear icon labeled "Config". This will open the configuration window.
 
