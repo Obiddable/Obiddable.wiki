@@ -36,7 +36,6 @@ Optionally, uncheck checkbox marked "Supress File Path Selections on Saving" in 
 
 Click "Save Changes" button to save all changes.
 
-</div>
 </details>
 
 <details>
@@ -74,7 +73,6 @@ Optionally, uncheck checkbox marked "Supress File Path Selections on Saving" in 
 
 Click "Save Changes" button to save all changes.
 
-</div>
 </details>
 
 <details>
@@ -99,7 +97,6 @@ Uncheck checkbox marked "Supress File Path Selections on Saving" in order to aut
 
 Click "Save Changes" button to save all changes.
 
-</div>
 </details>
 
 <details>
@@ -123,7 +120,6 @@ Uncheck the option marked "Automatically Open All Export Files"
 
 Click "Save Changes" button to save all changes.
 
-</div>
 </details>
 
 <details>
@@ -147,7 +143,6 @@ Uncheck the option marked "Automatically Open All Generated Reports"
 
 Click "Save Changes" button to save all changes.
 
-</div>
 </details>
 
 <details>
@@ -172,5 +167,4 @@ Click "Save Changes" button to save all changes.
 
 
 <big>Note that this will automatically be disabled after selecting to delete a bid.</big>
-</div>
 </details>
