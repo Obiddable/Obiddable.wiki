@@ -1,11 +1,7 @@
 This website includes all the documentation needed to understand the Obiddable application. Please note that some of this information is in the process of being edited or added upon.
 
-## Application Help
-
-This documentation will help you understand how to use the application and it's features.
-
-* [Application Configuration](/Application_Configuration.md)
-<!-- * [Reports General](/Reports_General.md)-->
+## Categories
+* [App
 
 ### General Navigation
 
