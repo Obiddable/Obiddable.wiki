@@ -1,11 +1,3 @@
-# Reports
-
-The application is able to generate reports based on the data for the user to view. These reports are generated within similar methods and can be viewed in similarmethods. This documentation will explain how to generate reports out of the system &amp; what reports are available. It will detail how to view the reports, and where they are stored. 
-
-# Exports
-
-The application is able to export data to user editable and viewable files. This is primarily through CSV &amp; Excel file formats. This documentation will help the user to understand how the exports work on the system and what they are able to do with these exports. Such as editing in excel, or importing back into the system.
-
 # Bids FAQ
 
 ## Q: How do I create a new Bid?
@@ -49,4 +41,4 @@ key on your keyboard. You will now be prompted to confirm your choice.
 
 Note that this operation cannot be undone. It is recommended to export bid fully before deleting it.
 
-After deleting the bid, the abillity to delete bids will be set to default OFF state.
+After deleting the bid, the ability to delete bids will be set to default OFF state.
