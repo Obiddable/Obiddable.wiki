@@ -1,1 +1,1 @@
-> [Go Back To The Wiki Home](Home)
+[Click here to go back to the home page.](Home)
